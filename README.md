@@ -2,6 +2,8 @@
 
 I'm **trying to optimize** a notoriously **complex loss function**, navigating a **high-dimensional, non-convex** landscape—**one small step at a time**. Probably, so are you!
 
+My site, **[ioannisantoniadis.github.io](https://ioannisantoniadis.github.io)**, brings together my background, research, learning books and projects.
+
 - **Choose your objective with caution**—you drift toward whatever you optimize.
 - **Curate what you train on**—you learn from what you keep feeding yourself.
 - **Set the pace**—bold enough to move, small enough not to overshoot.
@@ -32,4 +34,4 @@ Full CV [here](https://www.dropbox.com/scl/fi/8ivr3wr4eyzgz1rlop83s/iantoniadis_
 
 ## Contact
 
-[Email](mailto:ioannis.antoniadis.uk@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iantoniadis/)
+[Website](https://ioannisantoniadis.github.io) · [Email](mailto:ioannis.antoniadis.uk@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iantoniadis/)
