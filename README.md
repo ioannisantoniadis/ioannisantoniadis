@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/landscape-dark.svg">
-  <img alt="A loss landscape drawn as contour lines, with optimizers descending into its minima" src="assets/landscape-light.svg" width="100%">
-</picture>
+<img alt="A loss landscape drawn as contour lines, with optimizers descending into its minima" src="assets/landscape-dark.svg" width="100%">
 
 ## Hi, I'm Giannis
 
