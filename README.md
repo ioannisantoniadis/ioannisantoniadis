@@ -2,7 +2,7 @@
 
 ## Hi, I'm Giannis
 
-I'm a **machine learning engineer** at [Spotify](https://www.spotify.com/), working on ranking and personalization in London. Before that I spent four years on large-scale ranking and retrieval at [Expedia Group](https://www.expediagroup.com/home/default.aspx), after an MSc in AI at KU Leuven. In my spare time I write learning books and run small studies on how machine learning works.
+I'm a **senior machine learning engineer** at [Spotify](https://www.spotify.com/), working on ranking and personalization in London. Before that I spent four years on large-scale ranking and retrieval at [Expedia Group](https://www.expediagroup.com/home/default.aspx), after an MSc in AI at KU Leuven. In my spare time I write learning books and run small studies on how machine learning works.
 
 <a href="https://ioannisantoniadis.github.io"><img src="assets/cards/site.svg" width="100%" alt="Visit my site, ioannisantoniadis.github.io: background, projects, learning books and papers"></a>
 
