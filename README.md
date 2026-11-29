@@ -1,5 +1,3 @@
-<img alt="A loss landscape drawn as contour lines, with optimizers descending into its minima" src="assets/landscape-dark.svg" width="100%">
-
 ## Hi, I'm Giannis
 
 I'm a **senior machine learning engineer** at [Spotify](https://www.spotify.com/), working on ranking and personalization in London. Before that I spent four years on large-scale ranking and retrieval at [Expedia Group](https://www.expediagroup.com/home/default.aspx), after an MSc in AI at KU Leuven. In my spare time I write learning books and run small studies on how machine learning works.
